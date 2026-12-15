@@ -519,6 +519,17 @@ input, select, textarea { font-family: inherit; font-size: 14px; color: var(--te
   color: var(--text);
 }
 .content-page .answer-box strong { color: var(--primary-dark); }
+/* 엑셀 양식 미리보기 */
+.content-page .template-preview {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  margin: 14px auto 20px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.hero a { color: var(--primary); font-weight: 700; }
 /* 본문 중간 CTA */
 .inline-cta {
   display: flex;

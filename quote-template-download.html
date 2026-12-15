@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>견적서 양식 무료 다운로드 (엑셀) — 자동 계산 서식 + 작성법</title>
-<meta name="description" content="자동 계산 수식이 들어간 견적서 엑셀 양식을 무료로 다운로드하세요. 회원가입 없이 받을 수 있고, 웹에서 바로 만들어 PDF로 저장하는 방법도 안내합니다.">
+<title>견적서 양식 무료 다운로드 (엑셀) · 부가세 자동 계산 | 간편견적서</title>
+<meta name="description" content="견적서 양식 엑셀 파일을 회원가입 없이 무료로 받으세요. 수량과 단가만 넣으면 공급가액, 부가세 10%, 합계가 자동 계산되고 A4 한 장으로 인쇄됩니다.">
 <link rel="canonical" href="https://www.quickquote.kr/quote-template-download.html">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232563eb'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>견</text></svg>">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -18,6 +18,54 @@
   "inLanguage": "ko",
   "author": { "@type": "Organization", "name": "간편견적서" },
   "publisher": { "@type": "Organization", "name": "간편견적서" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "견적서 엑셀 양식은 정말 무료인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 회원가입이나 이메일 입력 없이 바로 받을 수 있고, 개인·사업자 모두 업무용으로 자유롭게 수정해서 쓰셔도 됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "부가세 없이(면세) 쓰려면 어떻게 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "29행의 부가세 수식(F29 칸)을 =0으로 바꾸면 합계가 공급가액과 같아집니다. 이때 위쪽의 '합계금액 (부가세 포함)' 문구도 '합계금액 (면세)'처럼 함께 고쳐 주세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "부가세 포함 금액으로 견적하려면 단가를 얼마로 넣나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "받을 총액을 1.1로 나눈 금액을 단가로 넣으면 됩니다. 예를 들어 총 110만원을 받으려면 단가에 1,000,000을 입력하세요. 나누어떨어지지 않는 금액은 1원 단위 차이가 날 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "품목이 15개보다 많으면 어떻게 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "품목 표 중간의 행을 복사해 그 아래에 '복사한 셀 삽입'으로 넣으세요. 금액 수식이 함께 복사되고 공급가액 합계 범위도 자동으로 늘어납니다. 추가한 뒤 합계가 맞는지 한 번 확인해 주세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "도장(직인)은 어떻게 넣나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "엑셀에서 삽입 → 그림으로 도장 이미지를 불러와 대표자 이름 옆에 놓으면 됩니다. 배경이 투명한 PNG가 깔끔합니다. 웹 도구에서는 이미지를 올리면 자동으로 배치됩니다."
+      }
+    }
+  ]
 }
 </script>
 </head>
@@ -37,14 +85,26 @@
   <h1>견적서 양식 무료 다운로드 (엑셀)</h1>
   <p class="updated">자동 계산 수식 포함 · 회원가입 없음 · A4 인쇄 최적화</p>
 
-  <p>바로 쓸 수 있는 견적서 엑셀 양식입니다. 품목·수량·단가만 입력하면 금액, 공급가액,
-  부가세 10%, 합계가 <strong>자동으로 계산</strong>되고, 그대로 인쇄하면 A4 한 장에 맞게
-  나옵니다. 회원가입이나 이메일 입력 없이 아래 버튼으로 즉시 받을 수 있습니다.</p>
+  <div class="answer-box">
+    <strong>한 줄 요약</strong> — 수량과 단가만 넣으면 <strong>공급가액·부가세 10%·합계가 자동 계산</strong>되는
+    견적서 엑셀 양식(.xlsx)입니다. 회원가입이나 이메일 입력 없이 아래 버튼으로 바로 받을 수 있고,
+    인쇄하면 A4 한 장에 맞게 나옵니다.
+  </div>
 
   <div class="cta-box">
     <strong>견적서 엑셀 양식</strong>
     <p style="margin:6px 0 0">자동 계산 수식 포함 · 무료 · .xlsx</p>
     <a href="quote-template.xlsx" download>⬇ 엑셀 양식 다운로드</a>
+  </div>
+
+  <h2>견적서 양식 미리보기</h2>
+  <p>예시 품목이 한 줄 들어 있는 상태입니다. 노란색 칸만 채우면 나머지 금액은 자동으로 계산됩니다.</p>
+  <img class="template-preview" src="quote-template-preview.png" width="823" height="933"
+       alt="견적서 엑셀 양식 미리보기 — 공급자 정보, 품목 표, 공급가액·부가세·합계 자동 계산">
+
+  <div class="inline-cta">
+    <span>엑셀이 없거나 휴대폰이라면 웹에서 바로 만들어 PDF로 저장하세요.</span>
+    <a href="./">견적서 만들기 →</a>
   </div>
 
   <h2>양식 사용법</h2>
@@ -68,13 +128,25 @@
   <table>
     <tr><th></th><th>엑셀 양식</th><th>웹 도구 (간편견적서)</th></tr>
     <tr><td>어울리는 경우</td><td>엑셀이 익숙하고 파일로 관리하고 싶을 때</td><td>설치·파일 관리 없이 빠르게 한 장 뽑을 때</td></tr>
-    <tr><td>자동 계산</td><td>금액·부가세·합계</td><td>금액·부가세·합계 + 한글 금액(一金) 표기</td></tr>
+    <tr><td>자동 계산</td><td>금액·부가세·합계</td><td>금액·부가세·합계 + 한글 금액 표기</td></tr>
     <tr><td>도장 삽입</td><td>직접 이미지 삽입</td><td>업로드하면 자동 배치</td></tr>
     <tr><td>부가세 옵션</td><td>수식 수정 필요</td><td>별도/포함/없음 클릭 한 번</td></tr>
     <tr><td>비용</td><td>무료</td><td>무료</td></tr>
   </table>
   <p>둘 다 무료니 편한 쪽을 쓰시면 됩니다. 모바일이거나 엑셀이 없는 환경이라면
   <a href="./">웹에서 바로 만들기</a>가 빠릅니다.</p>
+
+  <h2>견적서 양식 자주 묻는 질문</h2>
+  <h3>견적서 엑셀 양식은 정말 무료인가요?</h3>
+  <p>네. 회원가입이나 이메일 입력 없이 바로 받을 수 있고, 개인·사업자 모두 업무용으로 자유롭게 수정해서 쓰셔도 됩니다.</p>
+  <h3>부가세 없이(면세) 쓰려면 어떻게 하나요?</h3>
+  <p>29행의 부가세 수식(F29 칸)을 =0으로 바꾸면 합계가 공급가액과 같아집니다. 이때 위쪽의 '합계금액 (부가세 포함)' 문구도 '합계금액 (면세)'처럼 함께 고쳐 주세요.</p>
+  <h3>부가세 포함 금액으로 견적하려면 단가를 얼마로 넣나요?</h3>
+  <p>받을 총액을 1.1로 나눈 금액을 단가로 넣으면 됩니다. 예를 들어 총 110만원을 받으려면 단가에 1,000,000을 입력하세요. 나누어떨어지지 않는 금액은 1원 단위 차이가 날 수 있습니다.</p>
+  <h3>품목이 15개보다 많으면 어떻게 하나요?</h3>
+  <p>품목 표 중간의 행을 복사해 그 아래에 '복사한 셀 삽입'으로 넣으세요. 금액 수식이 함께 복사되고 공급가액 합계 범위도 자동으로 늘어납니다. 추가한 뒤 합계가 맞는지 한 번 확인해 주세요.</p>
+  <h3>도장(직인)은 어떻게 넣나요?</h3>
+  <p>엑셀에서 삽입 → 그림으로 도장 이미지를 불러와 대표자 이름 옆에 놓으면 됩니다. 배경이 투명한 PNG가 깔끔합니다. 웹 도구에서는 이미지를 올리면 자동으로 배치됩니다.</p>
 
   <h2>견적서 쓸 때 함께 보면 좋은 글</h2>
   <ul>
@@ -95,6 +167,7 @@
   <div class="footer-inner">
     <div>
       <a href="guide.html">사용 가이드</a>
+      <a href="quote-template-download.html">견적서 엑셀 양식</a>
       <a href="terms.html">이용약관</a>
       <a href="privacy.html">개인정보처리방침</a>
     </div>
